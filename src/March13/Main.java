@@ -23,5 +23,7 @@ public class Main {
         fnum=fnum+1;
         fnum+=division;
         System.out.println(fnum);
+
+        fnum+=addition;
     }
 }
